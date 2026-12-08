@@ -1,0 +1,17 @@
+{
+  "name": "regie-xr",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Régie locale hors ligne pour piloter une flotte de casques Meta Quest (ADB Wi-Fi)",
+  "type": "module",
+  "workspaces": ["server", "web"],
+  "scripts": {
+    "build": "npm run build -w web",
+    "start": "npm run build && npm run start -w server",
+    "sim": "npm run build && npm run sim -w server",
+    "dev": "npm run dev -w server",
+    "dev:web": "npm run dev -w web",
+    "test": "npm test -w server",
+    "typecheck": "npm run typecheck -w server && npm run typecheck -w web"
+  }
+}
